@@ -2,7 +2,7 @@
 
 The MEAN stack is a JavaScript based framework for developing web applications. It uses **M**ongoDB, **E**xpress.js, **A**ngularJS, and **N**ode.js as it's technology infrastructure. 
 
-Using JavaScript end to end, the MEAN stack is appealing because it uses a single programming language throughout it’s entire infrastructure. There are of course many benefits to this, one of which being that it leads to faster development and deployment of the application. 
+Using JavaScript end-to-end, the MEAN stack is appealing because it uses a single programming language throughout it’s entire infrastructure. There are of course many benefits to this, one of which being that it leads to faster development and deployment of the application. The MEAN stack is a popular choice for cloud based applications due to it's scalability and ability to handle a large number of users simultaneously. According to IBM, popular utilizations of the MEAN stack include Expense tracking-apps, News aggregation sites, and Mapping/geolocation applications.
 
 Below is a brief description of each of the technologies utilized:
 
