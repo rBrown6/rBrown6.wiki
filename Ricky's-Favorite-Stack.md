@@ -13,7 +13,7 @@ Angular is an open sourced framework used for single page, client-side web appli
 Node.js is a JavaScript based language that is used to program the code for servers. It is highly popular for cloud-based applications due to it’s effortless scalability and ability to process extremely large numbers of simultaneous connections and requests. Being JavaScript based, it seamlessly integrates with Angular.js and Express.js for smooth data serving.
 
 * Express.js
-Working “on top” of Node.js is Express.js. Express is what’s called the web application framework for Node.js. Express handles all of the interactions between the front-end and the database, ensuring a smooth experience for the end user. It is designed to be used with Node.js, making it a perfect framework choice for the MEAN stack.
+Working “on top” of Node.js is Express.js. Express is what’s called the web application framework for Node.js. Express handles all of the interactions between the front-end and the database, ensuring a smooth experience for the end user. It is lightweight and designed to be used with Node.js, making it a perfect framework choice for the MEAN stack.
 
 * MongoDB:
 MongoDB is an open sourced, NoSQL database used for high volume storage. It differs from more traditional database structures in that it uses collections and documents, rather than tables, rows and fields. It uses the JSON format and functions very well with Angular.js and Node.js, making it perfect for a JavaScript-heavy stack.
