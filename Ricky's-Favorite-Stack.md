@@ -6,13 +6,13 @@ Using JavaScript end to end, the MEAN stack is appealing because it uses a singl
 
 Below is a brief description of each of the technologies utilized:
 
-* AngularJS: 
+*** AngularJS:** 
 Angular is an open sourced framework used for single page, client-side web applications. It is a highly popular JavaScript based front-end language that creates dynamic and interactive webpages.
 
-* Node.js:
+*** Node.js:**
 Node.js is a JavaScript based language that is used to program the code for servers. It is highly popular for cloud-based applications due to it’s effortless scalability and ability to process extremely large numbers of simultaneous connections and requests. Being JavaScript based, it seamlessly integrates with Angular.js and Express.js for smooth data serving.
 
-* Express.js:
+*** Express.js:**
 Self titled the “fast, unopinionated, minimalist web framework”, Express works “on top” of Node.js to provide the web application framework for the server. Express handles all of the interactions between the front-end and the database, ensuring a smooth experience for the end user. It is lightweight and designed to be used with Node.js, making it a perfect framework choice for the MEAN stack.
 
 * MongoDB:
