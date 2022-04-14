@@ -1,1 +1,1 @@
-Test Ricky Wiki
+Ricky Rick's Wiki Wik
