@@ -1,6 +1,6 @@
 One of the preferred stacks today is the LAMP stack. I like it because it uses open source Linux and MySQL. 
 
-LAMP[12]
+LAMP
 1. Linux (operating system)
 2. Apache (web server)
 3. MySQL or MariaDB (database management systems)
