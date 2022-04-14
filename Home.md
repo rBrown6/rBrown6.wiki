@@ -1,6 +1,8 @@
 ### Which Stack Should I Choose And Why?
 
 NOTE TO TEAM: I CHOSE MY STACK PREFERENCE FROM THE MANY EXAMPLES IN THE WIKIPEDIA LINK BELOW (https://en.wikipedia.org/wiki/Solution_stack)
+NOTE TO TEAM: Anyone know how to reorder the list on the right so that the table of contents is below the home page?
+
 
 According to Wikipedia's Definition of A Stack:
 
