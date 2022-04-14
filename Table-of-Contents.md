@@ -1,6 +1,6 @@
 To find our recommendations on what are the best stacks and why, read on...
 
-Link to Hamid's Stack
-Link to Mimi's Stack
-Link to Ricky's Stack
-Link to the fourth stack
+1. Link to Hamid's Stack
+2. Link to Mimi's Stack
+3. Link to Ricky's Stack
+4. Link to the fourth stack
