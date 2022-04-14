@@ -17,5 +17,5 @@ The term "solution stack" has, historically, occasionally included hardware comp
 
 A full-stack developer is expected to be able to work in all the layers of the stack. A full-stack web developer can be defined by some[who?] as a developer or engineer who works with both the front and back ends of a website or application. This means they can lead platform builds that involve databases, user-facing websites, and working with clients during the planning phase of projects.
 
-Examples of stacks in Wikipedia (https://en.wikipedia.org/wiki/Solution_stack)
+[More Examples of Stacks in Wikipedia](https://en.wikipedia.org/wiki/Solution_stack)
 
