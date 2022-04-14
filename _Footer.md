@@ -1,1 +1,1 @@
-His a footer added by Hamid
+NSC IT 115 Group 2 Project Site. Footer contact: Hamid
