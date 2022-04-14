@@ -1,4 +1,4 @@
-Ricky Rick's Wiki Wik
+### Which Stack Should I Choose And Why?
 
 NOTE TO TEAM: I CHOSE MY STACK PREFERENCE FROM THE MANY EXAMPLES IN THE WIKIPEDIA LINK BELOW (https://en.wikipedia.org/wiki/Solution_stack)
 
