@@ -1,6 +1,6 @@
 ## The MEAN Stack
 
-The MEAN stack is a JavaScript based framework for developing web applications. It uses MongoDB, Express.js, AngularJS, and Node.js as it's technology infrastructure. 
+The MEAN stack is a JavaScript based framework for developing web applications. It uses **M**ongoDB, **E**xpress.js, **A**ngularJS, and **N**ode.js as it's technology infrastructure. 
 
 Using JavaScript end to end, the MEAN stack is appealing because it uses a single programming language throughout it’s entire infrastructure. There are of course many benefits to this, one of which being that it leads to faster development and deployment of the application. 
 
