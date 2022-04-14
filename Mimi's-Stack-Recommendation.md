@@ -1,4 +1,4 @@
-One of the preferred stacks today is the LAMP stack. I like it because it uses open source Linux and MySQL. 
+One of the preferred stacks today is the LAMP stack. I like it because it is a great open source using Linux and MySQL for big data. 
 
 LAMP
 1. Linux (operating system)
