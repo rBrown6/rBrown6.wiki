@@ -1,6 +1,8 @@
 Ricky Rick's Wiki Wik
 
-According to Wikipedia's Definition of A Stack(https://en.wikipedia.org/wiki/Solution_stack):
+NOTE TO TEAM: I CHOSE MY STACK PREFERENCE FROM THE MANY EXAMPLES IN THE WIKIPEDIA LINK BELOW (https://en.wikipedia.org/wiki/Solution_stack)
+
+According to Wikipedia's Definition of A Stack:
 
 In computing, a solution stack or software stack is a set of software subsystems or components needed to create a complete platform such that no additional software is needed to support applications.[1] Applications are said to "run on" or "run on top of" the resulting platform.
 
