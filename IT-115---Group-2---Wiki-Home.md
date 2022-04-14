@@ -5,7 +5,7 @@ NOTE TO TEAM: I CHOSE MY STACK PREFERENCE FROM THE MANY EXAMPLES IN THE WIKIPEDI
 - NOTE TO TEAM: Anyone know how to reorder the list on the right so that the table of contents is below the home page?
 
 
-According to Wikipedia's Definition of A Stack:
+According to uber wiki, Wikipedia, a stack can be defined as follows:
 
 In computing, a solution stack or software stack is a set of software subsystems or components needed to create a complete platform such that no additional software is needed to support applications.[1] Applications are said to "run on" or "run on top of" the resulting platform.
 
